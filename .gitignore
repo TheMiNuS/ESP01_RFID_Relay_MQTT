@@ -1,0 +1,75 @@
+# Keep the repo clean, avoid committing build artifacts, IDE caches and secrets.
+
+# --- Local secrets (DO NOT COMMIT) ---
+/main/config.h
+config.h
+
+# Optional local env/secrets files
+.env
+.env.*
+secrets/
+certs/
+
+# Common key/cert file extensions
+*.pem
+*.key
+*.crt
+*.cer
+*.der
+*.p12
+*.jks
+
+################################################################################
+# 2) Build outputs (Arduino/ESP8266)
+################################################################################
+
+# Arduino build intermediates
+*.ino.cpp
+*.o
+*.d
+*.gcno
+*.gcda
+
+# Firmware & ELF/map
+*.bin
+*.elf
+*.hex
+*.map
+
+# Local build folders sometimes used
+build/
+arduino_build_*/
+arduino_cache_*/
+
+# Optional: PlatformIO (if ever used in the future)
+.pio/
+.pioenvs/
+.piolibdeps/
+
+################################################################################
+# 3) IDE/editor/cache junk
+################################################################################
+# VS Code / JetBrains
+.vscode/
+.vscode-*
+*.code-workspace
+.idea/
+cmake-build-*/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Misc caches / logs
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+core.*
+
+node_modules/
+package-lock.json
+npm-debug.log*

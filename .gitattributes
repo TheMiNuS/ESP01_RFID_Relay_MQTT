@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.bat eol=crlf
+*.ps1 eol=crlf
+
+# Treat images and binaries as binary
+*.bin binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.der binary
+*.crt binary
+*.key binary
+*.p12 binary
